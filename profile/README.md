@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/novix-lab-logo-dark.png">
-    <img src="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/novix-lab-logo.png" width="360" alt="Novix Lab">
-  </picture>
+  <img src="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/cover.jpg" width="100%" alt="Novix Lab">
 </p>
 
 Novix Lab is an independent research institute. We are a hybrid organization
