@@ -1,49 +1,26 @@
 <p align="center">
-  <img src="https://novix.science/apple-touch-icon.png" width="88" alt="Novix">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/novix-lab-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/novix-lab-logo.png" width="360" alt="Novix Lab">
+  </picture>
 </p>
 
-<h1 align="center">Novix Lab</h1>
+Novix Lab is an independent research institute. We are a hybrid organization
+that closely integrates frontier fundamental research with commercial product
+development. We work in the spirit of open source and with an open mind, and we
+want to advance artificial superintelligence (ASI) together with the community.
 
-<p align="center">
-  We build AI agents that take research from idea to experiment,<br>
-  and we measure how well they improve their own work.
-</p>
+### Our main work
 
-<p align="center">
-  <a href="https://novix.science">Website</a> ·
-  <a href="https://novix.science/chat">Try Novix</a> ·
-  <a href="https://x.com/novix_science">X</a> ·
-  <a href="https://discord.com/invite/J6ws3Pj49k">Discord</a>
-</p>
-
----
-
-### What we work on
-
-**Measuring recursive self-improvement.** Research agents rarely get it right
-on the first attempt. They build a candidate, measure it, and revise it over
-hours. We measure how well frontier models do this, and how fast that ability
-changes as new models come out.
-
-**Infrastructure for long-horizon agents.** Our evaluation platform runs
-research tasks with very different needs, from CPU-only containers to GPU
-jobs, and from 15-minute to 12-hour budgets. Final submissions are frozen and
-graded in fresh containers by sealed verifiers, so agents never see the
-answers while they work.
-
-**Novix, the agentic co-scientist.** [novix.science](https://novix.science)
-helps researchers generate ideas, survey literature, design methods, analyze
-data, and run experiments.
-
-### Projects
-
-| Project | What it is | Status |
-|---|---|---|
-| **RSI-Index** | A versioned, model-level index of recursive self-improvement capability. Long-horizon research and engineering tasks from established benchmarks, scored on one 0–100 scale. | Open-source release in preparation |
-| [AI-Researcher](https://github.com/HKUDS/AI-Researcher) | Autonomous scientific innovation agent (NeurIPS 2025). Novix is its production version. | Open source |
+- **[Human Frontier Mission](https://hf-mission.com/)**: an open platform for
+  autonomous scientific discovery, where self-improving AI agents take on
+  expert-defined research challenges and publish traceable results.
+- **[Novix](https://novix.science/)**: an AI agentic co-scientist that takes
+  research from idea generation to experimental validation.
+- **[RSI-Index](https://rsi-index.sh/)**: large-scale evaluation
+  infrastructure for recursive self-improvement.
 
 ### Get in touch
 
-For questions or collaboration, reach us on
-[Discord](https://discord.com/invite/J6ws3Pj49k) or
-[X](https://x.com/novix_science).
+Reach us on [X](https://x.com/novix_science) or
+[Discord](https://discord.com/invite/J6ws3Pj49k).
