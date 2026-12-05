@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/cover.jpg" width="100%" alt="Novix Lab">
+  <img src="https://raw.githubusercontent.com/Novix-Lab/.github/main/profile/assets/cover.png" width="100%" alt="Novix Lab">
 </p>
 
 Novix Lab is an independent research institute. We are a hybrid organization
